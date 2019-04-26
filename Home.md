@@ -202,3 +202,10 @@ The fileName with which the new object will be saved. The quality of the saved i
 
 ### Returns
 The image object.
+
+# Chaining
+We also provide a chaining functionality to call multiple APIs together as follows. For example, to get a grayscale image, rotate by 90 degrees, add padding and then save, we could call the above APIs as follows:
+
+```
+img.grayScale().rotateAntiClockwise().padding(16).save("output.jpeg", 100);
+```
